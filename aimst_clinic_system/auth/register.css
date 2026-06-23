@@ -1,0 +1,175 @@
+/* Register Page */
+
+.register-wrapper{
+    max-width:1200px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.register-card{
+    background:#fff;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.register-header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.register-header h2{
+    margin:0;
+    color:#0f172a;
+    font-size:32px;
+}
+
+.register-header p{
+    color:#64748b;
+    margin-top:8px;
+}
+
+.register-form{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group.full{
+    grid-column:1 / -1;
+}
+
+.form-group label{
+    margin-bottom:8px;
+    font-weight:600;
+    color:#334155;
+    font-size:14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    padding:12px 15px;
+    border:1px solid #cbd5e1;
+    border-radius:10px;
+    background:#fff;
+    font-size:15px;
+    transition:.2s;
+}
+
+.form-group textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-color:#0891b2;
+    outline:none;
+    box-shadow:0 0 0 3px rgba(8,145,178,.15);
+}
+
+/* Section Title */
+
+.section-title{
+    grid-column:1 / -1;
+    margin-top:15px;
+    margin-bottom:0;
+    padding-bottom:10px;
+    border-bottom:2px solid #e2e8f0;
+    color:#0891b2;
+    font-size:20px;
+}
+
+/* Buttons */
+
+.button-row{
+    grid-column:1 / -1;
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    margin-top:15px;
+}
+
+.button-row button,
+.button-row .btn{
+    min-width:180px;
+    text-align:center;
+}
+
+button,
+.btn{
+    background:#0891b2;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    cursor:pointer;
+    font-weight:600;
+    transition:.2s;
+}
+
+button:hover,
+.btn:hover{
+    background:#0e7490;
+}
+
+.btn-secondary{
+    background:#64748b;
+}
+
+.btn-secondary:hover{
+    background:#475569;
+}
+
+/* Success / Error */
+
+.success{
+    background:#dcfce7;
+    color:#166534;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.error{
+    background:#fee2e2;
+    color:#991b1b;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .register-form{
+        grid-template-columns:1fr;
+    }
+
+    .button-row{
+        flex-direction:column;
+    }
+
+    .button-row button,
+    .button-row .btn{
+        width:100%;
+    }
+
+    .register-card{
+        padding:20px;
+    }
+
+    .register-header h2{
+        font-size:26px;
+    }
+}
